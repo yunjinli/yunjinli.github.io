@@ -272,6 +272,44 @@
           <span data-download-label>Dataset</span>
         </a>
       {% endif %}
+      {% if entry['hf-space'] %}
+        {% assign space_id = entry['hf-space'] | remove: 'https://huggingface.co/spaces/' %}
+        <a
+          href="https://huggingface.co/spaces/{{ space_id | escape }}"
+          class="btn btn-sm z-depth-0"
+          title="Demo on Hugging Face"
+          aria-label="{{ space_id | escape }} demo on Hugging Face"
+        >
+          <img
+            class="publication-hf-icon"
+            src="{{ '/assets/img/huggingface.svg' | relative_url | bust_file_cache }}"
+            width="14"
+            height="14"
+            alt=""
+            aria-hidden="true"
+          >
+          Demo
+        </a>
+      {% endif %}
+      {% if entry['hf-model'] %}
+        {% assign model_id = entry['hf-model'] | remove: 'https://huggingface.co/' %}
+        <a
+          href="https://huggingface.co/{{ model_id | escape }}"
+          class="btn btn-sm z-depth-0"
+          title="Model on Hugging Face"
+          aria-label="{{ model_id | escape }} model on Hugging Face"
+        >
+          <img
+            class="publication-hf-icon"
+            src="{{ '/assets/img/huggingface.svg' | relative_url | bust_file_cache }}"
+            width="14"
+            height="14"
+            alt=""
+            aria-hidden="true"
+          >
+          Model
+        </a>
+      {% endif %}
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = entry.altmetric or entry.doi or  entry.eprint or entry.pmid or entry.isbn %}

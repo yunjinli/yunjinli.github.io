@@ -343,6 +343,8 @@ filtered_bibtex_keywords:
     google_scholar,
     google_scholar_id,
     hf-dataset,
+    hf-model,
+    hf-space,
     html,
     pdf,
     poster,
