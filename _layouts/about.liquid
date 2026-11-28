@@ -4,7 +4,9 @@ layout: default
 <article class="portfolio">
   <section class="portfolio-hero" id="about" aria-labelledby="about-heading">
     <div class="portfolio-bio">
-      <p class="portfolio-eyebrow">{{ page.eyebrow | escape }}</p>
+      {% if page.eyebrow %}
+        <p class="portfolio-eyebrow">{{ page.eyebrow | escape }}</p>
+      {% endif %}
       <h1 id="about-heading">
         {{ site.first_name | escape }}
         {% if site.middle_name -%}

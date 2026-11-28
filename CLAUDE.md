@@ -48,7 +48,7 @@ Edit `_config.yml` for:
 - `scholar.first_name` and `scholar.last_name`: author names to highlight in
   publications. These match the BibTeX author, independently of the display name.
 - `max_author_limit` and `scholar.style`: bibliography presentation.
-- `icon`: favicon filename in `assets/img/` (currently `favicon.svg`).
+- `icon`: favicon filename in `assets/img/` (currently `favicon-avatar.png`, the pixel-art avatar).
 - `last_updated`, `impressum_path`: optional footer information.
 - `footer_text`: footer copy on article/archive pages. Homepage credits use
   `_includes/portfolio-footer.liquid`.

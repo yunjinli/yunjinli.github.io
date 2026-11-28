@@ -3,7 +3,6 @@ layout: about
 title: about
 permalink: /
 portfolio: true
-eyebrow: Robotics & embodied intelligence
 profile:
   image: terminal-photo.jpg
   hover_image: terminal-photo-pixel.png
@@ -11,7 +10,7 @@ profile:
   caption: PhD student · TUM
 news: true
 selected_papers: true
-projects: true
+projects: false
 contact:
   eyebrow: Students & collaborators
   heading: Let's work together.
