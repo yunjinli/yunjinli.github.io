@@ -163,6 +163,10 @@ The browser reads these public APIs via `assets/js/portfolio.js`:
   (`assets/img/huggingface.svg`). The request uses `downloadsAllTime`, not the
   monthly `downloads` field. Counts are cached for one hour in session storage;
   failures retain a cached total or leave a working Dataset link. No key is needed.
+- `hf-model` (`owner/model` or `https://huggingface.co/owner/model`) adds a Model
+  button with all-time downloads, fetched and cached the same way.
+- `hf-space` (`owner/space` or `https://huggingface.co/spaces/owner/space`) adds
+  a Demo link, without a count.
 
 These browser metrics update independently of the daily citation rebuild.
 Without JavaScript, the buttons still link to their destinations.

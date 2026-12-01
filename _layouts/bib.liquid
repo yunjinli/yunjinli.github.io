@@ -295,7 +295,8 @@
         {% assign model_id = entry['hf-model'] | remove: 'https://huggingface.co/' %}
         <a
           href="https://huggingface.co/{{ model_id | escape }}"
-          class="btn btn-sm z-depth-0"
+          class="publication-model btn btn-sm z-depth-0"
+          data-hf-model="{{ model_id | escape }}"
           title="Model on Hugging Face"
           aria-label="{{ model_id | escape }} model on Hugging Face"
         >
@@ -307,7 +308,7 @@
             alt=""
             aria-hidden="true"
           >
-          Model
+          <span data-download-label>Model</span>
         </a>
       {% endif %}
     </div>
