@@ -35,7 +35,7 @@ existing contact description. The biography supports Markdown links and emphasis
 Edit `_config.yml` for:
 
 - `first_name`, `middle_name`, `last_name`: displayed name. The main heading
-  greets with the first name ("Hi, I'm Jim."), and the navigation uses the
+  greets with the first name ("I'm Jim 👋"), and the navigation uses the
   first and last names.
 - `email`, `github_username`, `scholar_userid`, `linkedin_username`: contact
   and profile links. Use the profile ID/username, not the full URL.
