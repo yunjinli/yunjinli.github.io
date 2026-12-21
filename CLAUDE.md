@@ -120,7 +120,8 @@ profile, regardless of the cached snapshot's age. With
 SearchApi (`searchapi.io`) is different from SerpApi. Without the key, local
 builds try Scholar directly, which may be blocked; this does not stop the build.
 
-- A known count renders as **Cited by N**, with its check date in the tooltip.
+- A known count above zero renders as **Cited by N**, with its check date in the
+  tooltip. Uncited papers keep the plain Google Scholar link.
 - A missing count leaves a working link to the configured Scholar article.
 - A missing or invalid article reference falls back to a title search, without
   fetching a count. Unknown counts are never presented as zero.

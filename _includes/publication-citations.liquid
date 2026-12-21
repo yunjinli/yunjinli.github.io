@@ -1,9 +1,14 @@
 {% if site.enable_publication_badges.google_scholar %}
   {% assign citation = entry | scholar_citation %}
+  {% comment %} Uncited papers keep the plain Scholar link rather than showing zero. {% endcomment %}
+  {% assign show_citations = false %}
+  {% if citation.citations != null and citation.citations > 0 %}
+    {% assign show_citations = true %}
+  {% endif %}
   <a
     class="publication-citations btn btn-sm z-depth-0"
     href="{{ citation.url | escape }}"
-    {% if citation.citations != null %}
+    {% if show_citations %}
       title="Google Scholar citations{% if citation.checked_at %} · Checked {{ citation.checked_at | date: '%b %d, %Y' }}{% endif %}"
       aria-label="{{ citation.citations }} Google Scholar citations for {{ entry.title | escape }}"
     {% else %}
@@ -11,7 +16,7 @@
     {% endif %}
   >
     <i class="ai ai-google-scholar" aria-hidden="true"></i>
-    {% if citation.citations != null -%}
+    {% if show_citations -%}
       Cited by {{ citation.citations -}}
     {%- else -%}
       Google Scholar <span aria-hidden="true">↗</span>
