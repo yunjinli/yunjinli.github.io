@@ -16,15 +16,21 @@ layout: default
       </h1>
       <div class="portfolio-intro">{{ content }}</div>
       <div class="portfolio-social" aria-label="Contact and profiles">
-        <a href="mailto:{{ site.email }}"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email</a>
+        <a href="mailto:{{ site.email }}" title="Email" aria-label="Email">{% include social-icon.liquid name="mail" %}</a>
         {% if site.scholar_userid -%}
-          <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Scholar <span aria-hidden="true">↗</span></a>
+          <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" title="Google Scholar" aria-label="Google Scholar">
+            {%- include social-icon.liquid name="school" -%}
+          </a>
         {%- endif %}
         {% if site.github_username -%}
-          <a href="https://github.com/{{ site.github_username }}">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/{{ site.github_username }}" title="GitHub" aria-label="GitHub">
+            {%- include social-icon.liquid name="github" -%}
+          </a>
         {%- endif %}
         {% if site.linkedin_username -%}
-          <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" title="LinkedIn" aria-label="LinkedIn">
+            {%- include social-icon.liquid name="linkedin" -%}
+          </a>
         {%- endif %}
       </div>
     </div>

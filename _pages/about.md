@@ -25,4 +25,4 @@ I'm a PhD student at the [Learning Systems and Robotics Lab](https://www.ce.cit.
 
 I work on **safe embodied interaction for humanoid robots**, with a current focus on real2sim for articulated objects in our daily life.
 
-Previously, I completed my Master’s at TUM, focusing on helping machines develop a richer understanding of the 3D world. In the Computer Vision Group, led by [Prof. Dr. Daniel Cremers](https://cvg.cit.tum.de/members/cremers/), I worked on three research projects: [VXP (3DV 2025)](https://yunjinli.github.io/projects-vxp/), [TRASE (3DV 2026)](https://yunjinli.github.io/project-sadg/), and [UniLoc](https://yan-xia.github.io/projects/UniLoc/).
+I obtained my M.Sc. at TUM, during which I was advised by [Prof. Daniel Cremers](https://cvg.cit.tum.de/members/cremers/) in the Computer Vision Group.

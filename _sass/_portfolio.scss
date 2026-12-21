@@ -218,24 +218,29 @@ html[data-theme="dark"] .portfolio-page {
 .portfolio-social {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 22px;
+  gap: 10px 18px;
   margin-top: 25px;
 
   a {
-    font-size: 13px;
-    font-weight: 500;
-  }
-  i {
-    margin-right: 4px;
-  }
-  span {
-    display: inline-block;
-    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-left: -6px;
+    border-radius: 8px;
     transition: transform 180ms ease;
   }
-  a:hover span {
-    transform: translate(2px, -2px);
+  a:hover,
+  a:focus-visible {
+    transform: translateY(-2px);
   }
+}
+
+.portfolio-social-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
 }
 
 .portfolio-portrait {
